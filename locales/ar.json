@@ -1,0 +1,22 @@
+{
+  "siteName": "مؤسسة د. ديدغر",
+  "heroTitle": "خدمات البحوث والمشاريع الأكاديمية الفاخرة",
+  "heroSubtitle": "أطروحات، مقالات، تحليلات إحصائية وحلول بحثية احترافية",
+  "startProject": "ابدأ المشروع",
+  "contactUs": "اتصل بنا",
+  "servicesTitle": "خدماتنا",
+  "service1": "الأطروحات والرسائل",
+  "service2": "التحليل الإحصائي وعلوم البيانات",
+  "service3": "الكتابة والنشر الأكاديمي",
+  "aboutTitle": "من نحن",
+  "aboutText": "فريق من الخبراء والأكاديميين مع خبرة تفوق 10 سنوات.",
+  "contactTitle": "أرسل طلبك",
+  "name": "الاسم الكامل",
+  "phone": "رقم الهاتف",
+  "serviceType": "نوع الخدمة",
+  "description": "وصف المشروع",
+  "send": "إرسال الطلب",
+  "successMsg": "تم إرسال طلبك بنجاح!",
+  "placeholderHero": "مكان صورة الهيرو — الملف: public/images/hero.jpg",
+  "placeholderTeam": "مكان صورة الفريق — الملف: public/images/team.jpg"
+}

@@ -1,0 +1,22 @@
+{
+  "siteName": "Dr. Didgar Institute",
+  "heroTitle": "Premium Research & Academic Project Services",
+  "heroSubtitle": "Theses, articles, statistical analysis and full research solutions",
+  "startProject": "Start Project",
+  "contactUs": "Contact Us",
+  "servicesTitle": "Our Services",
+  "service1": "Thesis & Dissertation",
+  "service2": "Statistical Analysis & Data Science",
+  "service3": "Academic Writing & Publication",
+  "aboutTitle": "About Us",
+  "aboutText": "A team of expert researchers and academics with 10+ years of experience.",
+  "contactTitle": "Send Your Request",
+  "name": "Full Name",
+  "phone": "Phone Number",
+  "serviceType": "Service Type",
+  "description": "Project Description",
+  "send": "Send Request",
+  "successMsg": "Your request has been sent successfully!",
+  "placeholderHero": "Hero image placeholder — file: public/images/hero.jpg",
+  "placeholderTeam": "Team image placeholder — file: public/images/team.jpg"
+}

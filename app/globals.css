@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom luxurious theme */
+:root{
+  --primary-1: #5b21b6;
+  --primary-2: #7c3aed;
+  --accent: #f59e0b;
+  --muted: #6b7280;
+}
+
+html { font-family: Inter, system-ui, -apple-system, 'Vazirmatn', sans-serif; }
+
+html[dir="rtl"] { direction: rtl; }
+
+body { background: linear-gradient(180deg, rgba(250,250,252,1), rgba(243,244,246,1)); }
+
+.container { max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+
+.hero { background: linear-gradient(135deg,var(--primary-1),var(--primary-2)); color: white; }
+
+.card { background: rgba(255,255,255,0.9); box-shadow: 0 10px 30px rgba(15,23,42,0.08); border-radius: 1rem; padding: 1.5rem; }
+
+.btn-primary { background: linear-gradient(90deg,var(--primary-2),var(--primary-1)); color: white; padding: 0.75rem 1.25rem; border-radius: 9999px; font-weight: 600; }
+
+.placeholder-img { display:flex; align-items:center; justify-content:center; color: var(--muted); background: repeating-linear-gradient(45deg, rgba(0,0,0,0.02) 0 10px, rgba(255,255,255,0.02) 10px 20px); border: 2px dashed rgba(0,0,0,0.04); border-radius: 0.75rem; padding: 1rem; }
+
+.lang-switch { border: 1px solid rgba(255,255,255,0.12); padding: 0.4rem 0.6rem; border-radius: 9999px; background: rgba(0,0,0,0.08); }
+
+.footer { background: linear-gradient(180deg,#0f172a,#020617); color: rgba(255,255,255,0.85); }
